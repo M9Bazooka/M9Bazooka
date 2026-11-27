@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3400&pause=1000&color=959CFF&center=true&vCenter=true&width=700&lines=Production+AI+systems%2C+shipped+end+to+end;Agentic+LLM+apps+%C2%B7+voice+agents+%C2%B7+media+pipelines;Full-stack+products+with+real+users+behind+them;Open+to+roles%2C+contract+work+and+collaborations)](https://m9bazooka.github.io)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3400&pause=1000&color=959CFF&center=true&vCenter=true&width=700&lines=Production+AI+systems%2C+shipped+end+to+end;Agentic+LLM+apps+%C2%B7+voice+agents+%C2%B7+media+pipelines;Full-stack+products+with+real+users+behind+them;Open+to+full-time+engineering+roles+in+the+UK)](https://m9bazooka.github.io)
 
 <a href="https://m9bazooka.github.io"><img src="https://img.shields.io/badge/Portfolio-m9bazooka.github.io-2B34C9?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
 <a href="mailto:mohd.wali.uddin.2003@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
@@ -159,15 +159,18 @@ Each card opens a write-up with the architecture, the decisions and — where I 
 
 **MSc Artificial Intelligence** — Aston University, completed 2026<br>
 **BCA, AI specialisation** — KL University, GPA 9.14/10<br>
+**BBA (Online)** — KL University, 2023–2026<br>
 **AWS Certified AI Practitioner** · **IBM AI Developer** · **Automation Anywhere RPA Advanced**<br>
-Founder of **Verris**, an AI studio building agents, automations and web platforms for businesses<br>
+**Founding Engineer, Verris Technologies Ltd** — a four-person software and AI company, Nov 2025–present<br>
+**Founder & Engineer, Eatlo** — restaurant ordering SaaS, Mar–Sep 2026, now run by its team in India<br>
+**Full-Stack Developer (contract), Tap2DineIn** — Apr–May 2026<br>
 English (professional) · Urdu (native) · Arabic (basic conversational)
 
 <br>
 
 ## Get in touch
 
-Based in Birmingham, UK. Open to engineering roles, contract work and collaborations — remote or relocating.
+Based in Birmingham, UK. Open to full-time engineering roles across the UK, including London.
 
 If you have something you want built, or you want to talk through how one of these systems works, email is the fastest way to reach me and I'm happy to screen-share any of it.
 
